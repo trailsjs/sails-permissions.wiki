@@ -11,5 +11,5 @@ Settings for sails models. These can also be set per-Model in the individual Mod
 | name | description | default |
 |:-----|:------------|:--------|
 | `adminEmail` | the email address of the admin/root user | `admin@example.com`
-| `adminUsername | admin username | `admin`
+| `adminUsername` | admin username | `admin`
 | `adminPassword` | admin password | `admin1234`
