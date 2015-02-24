@@ -8,6 +8,7 @@ Read about the [**Concepts**](https://github.com/tjwebb/sails-permissions/wiki/C
 
 1. [Install npm Module](https://github.com/tjwebb/sails-permissions#install)
 2. [Generate sails.js Extension](https://github.com/tjwebb/sails-permissions#usage)
+3. [Install Policies](https://github.com/tjwebb/sails-permissions#4-update-configs)
 
 ## Usage
 
