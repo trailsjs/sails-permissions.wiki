@@ -17,4 +17,4 @@ A `Model` is one of your defined Waterline collections; in sails.js, these are t
 #### Role
 `Role` links a `User` to a group of `Permission`. Many Users can share the same Role.
 
-A `Permission` can only be granted to a single `Role. (Permission->Role is many->one) For example, if two `Roles` want to permit the same action, two `Permission` objects must be created.
+A `Permission` can only be granted to a single `Role`. (Permission->Role is many->one) For example, if two `Roles` want to permit the same action, two `Permission` objects must be created.
