@@ -1,3 +1,5 @@
+# <img src="http://cdn.tjw.io/images/sails-logo.png" height='43px' /> permissions
+
 ### `sails.config.models`
 
 Settings for sails models. These can also be set per-Model in the individual Model files (in api/models)
