@@ -1,3 +1,5 @@
+# <img src="http://cdn.tjw.io/images/sails-logo.png" height='43px' /> permissions
+
 #### Overview
 A `User` is allowed to perform an action on an object if they have a `Role` which has the requested `Permission`.
 
