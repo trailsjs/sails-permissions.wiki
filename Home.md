@@ -11,8 +11,8 @@ Read about the [**Concepts**](https://github.com/tjwebb/sails-permissions/wiki/C
 
 ## Usage
 
-- [Creating Users](https://github.com/tjwebb/sails-auth/wiki/Creating-Users)
-- [Creating Roles and Permissions]()
+1. [Creating Users](https://github.com/tjwebb/sails-auth/wiki/Creating-Users)
+2. [Creating Roles and Permissions]()
 
 ## Reference
 
