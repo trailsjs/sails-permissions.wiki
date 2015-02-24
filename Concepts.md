@@ -1,5 +1,3 @@
-## Concepts
-
 #### Overview
 A `User` is allowed to perform an action on an object if they have a `Role` which has the requested `Permission`.
 
