@@ -11,10 +11,10 @@ Read about the [**Concepts**](https://github.com/tjwebb/sails-permissions/wiki/C
 
 ## Usage
 
-- [Configuration](https://github.com/tjwebb/sails-permissions/wiki/Configuration)
+- [Creating Users](https://github.com/tjwebb/sails-auth/wiki/Creating-Users)
 - [Creating Roles and Permissions]()
 
 ## Reference
 
-- This Wiki
+- [Configuration](https://github.com/tjwebb/sails-permissions/wiki/Configuration)
 - [Test Suite](https://github.com/tjwebb/sails-permissions/blob/master/test.js)
