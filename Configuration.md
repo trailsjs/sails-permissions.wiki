@@ -4,7 +4,7 @@ Settings for sails models. These can also be set per-Model in the individual Mod
 
 | name | description | default |
 |:-----|:------------|:--------|
-| `autoCreatedBy` | automatically set `createdBy` attribute on newly created objects | `true`
+| `autoCreatedBy` | automatically set `createdBy` and `owner` attributes on newly created objects | `true`
 
 ## `sails.config.permissions`
 
