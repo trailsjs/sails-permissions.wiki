@@ -17,4 +17,4 @@ Read about the [**Concepts**](https://github.com/tjwebb/sails-permissions/wiki/C
 ## Reference
 
 - This Wiki
-- [Test Suite](https://github.com/tjwebb/sails-permissions/blob/master/test.js
+- [Test Suite](https://github.com/tjwebb/sails-permissions/blob/master/test.js)
