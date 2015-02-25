@@ -12,7 +12,7 @@ Read the very brief [**Conceptual Overview**](https://github.com/tjwebb/sails-pe
 
 ## Usage
 
-1. [Creating Users](https://github.com/tjwebb/sails-auth/wiki/Creating-Users)
+1. [Creating Users](https://github.com/tjwebb/sails-auth/wiki/Creating-Users#using-sails-permissions)
 2. [Managing Roles and Permissions](https://github.com/tjwebb/sails-permissions/wiki/Managing-Roles-and-Permissions)
 
 ## Reference
