@@ -35,7 +35,7 @@ Promise.bind({ }, Role.findOne({ name: 'collaborator' })
     this.role = role;
     return Model.find({ name: [ 'Project', 'Issue' ] });
   })
-  .each(function (model) {
+  .map(function (model) {
     return [
       Permission.create({
         model: model.id,
