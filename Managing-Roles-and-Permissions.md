@@ -50,10 +50,32 @@ Promise.bind({ }, Role.findOne({ name: 'collaborator' })
     ];
   })
   .spread(createPermission, readPermission) {
-    console.log('new create permission', createPermission);
-    console.log('new read permission', readPermission);
+    sails.log('new create permission', createPermission);
+    sails.log('new read permission', readPermission);
   })
-  .catch(function (error) 
-    console.error(error);
-  });
+  .catch(sails.log.error);
+```
+
+## Revoking Permissions
+Permissions are revoked simply by deleting the relevant `Permission` object.
+
+Let's say we want to revoke the `create` Permission we just granted to the `collaborator` Role for `Project`.
+
+```js
+Promise.bind({ }, Role.findOne({ name: 'collaborator' })
+  .then(function (role) {
+    this.role = role;
+    return Model.findOne({ name: 'Project' });
+  })
+  .then(function (model) {
+    return Permission.destroy({
+      model: model.id,
+      action: 'read',
+      role: role.id,
+    });
+  })
+  .then(function () {
+    sails.log('revoked "read" from "collaborator" on "Project"');
+  })
+  .catch(sails.log.error);
 ```
