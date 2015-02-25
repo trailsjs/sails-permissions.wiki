@@ -2,7 +2,7 @@
 
 Comprehensive sails.js user permissions and entitlements system. Supports user authentication with passport.js, role-based permissioning, object ownership, and row-level security.
 
-Read the very brief [**Conceptual Overview**](https://github.com/tjwebb/sails-permissions/wiki/Concepts) of sails-permissions before continuing.
+Read the very brief [**Conceptual Overview**](https://github.com/tjwebb/sails-permissions/wiki/Conceptual-Overview) of sails-permissions before continuing.
 
 ## Installation
 
