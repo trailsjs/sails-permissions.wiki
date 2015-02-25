@@ -20,6 +20,10 @@ User.findOne({ username: 'tjwebb' })
   });
 ```
 
+You can also use the sails.js blueprint endpoints to accomplish the same thing, e.g. `GET /role/create?name=collaborator`. 
+
+**Note:** When using the REST endpoints, make sure you are authenticated as a user who has sufficient Permissions to create new Roles! By default, the only user allowed to do this is [**the admin user**](https://github.com/tjwebb/sails-permissions#3-set-environment-variables).
+
 ## Creating Permissions
 Creating a Role is super easy. By default, new Roles have no Permissions. To grant new Permissions to a Role, just create Permission objects just like any other sails.js model, and associate it with a Role.
 
