@@ -18,4 +18,4 @@ Read the very brief [**Conceptual Overview**](https://github.com/tjwebb/sails-pe
 ## Reference
 
 - [Configuration](https://github.com/tjwebb/sails-permissions/wiki/Configuration)
-- [Test Suite](https://github.com/tjwebb/sails-permissions/blob/master/test.js)
+- [Test Suite](https://github.com/tjwebb/sails-permissions/tree/master/test)
