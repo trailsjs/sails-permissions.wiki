@@ -8,7 +8,7 @@ A `Permission` grants a `Role` the ability to perform a particular `action` on a
 
 #### Criteria
 
-A `Criteria` is an optional extension of a `Permission`.  It can have either a blacklist, a 'where' clause, or both.  A 'where' clause limits the scope of the `Permission`, and a blacklist disallows action on the specified model attributes.  There is a one-to-one relationship between `Permission` and `Criteria`.  A single `Criteria` can have multiple 'where' clause/blacklist sets.  
+A `Criteria` is an optional extension of a `Permission`.  It can have either a blacklist, a 'where' clause, or both.  A 'where' clause limits the scope of the `Permission`, and a blacklist disallows action on the specified model attributes.  There is a one-to-many relationship between `Permission` and `Criteria`.
 
 #### Action
 An `action` can be one of:
