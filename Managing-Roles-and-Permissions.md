@@ -49,7 +49,7 @@ Promise.bind({ }, Role.findOne({ name: 'collaborator' })
       })
     ];
   })
-  .spread(createPermission, readPermission) {
+  .spread(function(createPermission, readPermission) {
     sails.log('new create permission', createPermission);
     sails.log('new read permission', readPermission);
   })
