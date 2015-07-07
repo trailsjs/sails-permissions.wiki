@@ -128,3 +128,24 @@ PermissionService.removeUsersFromRole([‘someusername’, ‘tjwebb’], ‘col
         sails.log(‘removed “someusername” and “tjwebb” from role “collaborator”’);
     });
 ```
+
+## Permission Criteria
+
+`Criteria` are used to specify further conditions that must be met for a `Permission` to be valid.  `Criteria` have two important fields, 'where' and 'blacklist'.  The 'where' field uses waterline query syntax to specify a condition that must be true for a `Permission` to be valid.  
+
+For instance, a user may only have permission to update an Issue if it is a public issue (assume that Issue has a boolean field 'public').  The `Criteria` for this situation would look like this:
+```js
+{ where: { public: true } }
+```
+This `Criteria` would be associated with a `Permission` granting the update action on the Issue model to some particular role.
+
+The 'blacklist' field is used for attribute-level permissions.  For update and create requests, it returns an error if a field in the blacklist is included in the request.  For get requests, it filters the blacklisted fields from the response.  
+
+For the same Issue 'update' `Permission`, we could blacklist the 'public' field.  This would prevent the role associated with this `Permission` from updating the value of the field.
+
+To create this Permission, we can use the PermissionService helper:
+
+```js
+PermissionService.grant({role: 'collaborator', model: 'Issue', action: 'update', 
+                         criteria: { where: { public: true }, blacklist: ['public'] } })
+```
