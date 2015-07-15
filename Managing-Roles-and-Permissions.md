@@ -13,7 +13,7 @@ Let's say you want to create a new Role called `collaborator`, and assign it to 
         return Role.create({
           name: 'collaborator',
           users: [ user.id ]
-        });
+        })
       .then(function (role) {
         console.log(role);
       })
