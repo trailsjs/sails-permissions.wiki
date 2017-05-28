@@ -29,9 +29,9 @@ Let's say you want to create a new Role called `collaborator`, and assign it to 
 2. Via the PermissionService helper method ’createRole’.
     Note that this method requires creating one or more `Permission` objects as part of the method call (see the 'permissions' key in the object passed into the createRole function below).
     ```js
-    PermissionService.createRole({ name: ‘collaborator’, users: ‘tjwebb’, 
-                                   permissions: [{ model: ‘mymodel’, action: ‘create’ }, 
-                                                 { model: ‘myothermodel’, action: ‘read’ }] })
+    PermissionService.createRole({ name: 'collaborator', users: 'tjwebb', 
+                                   permissions: [{ model: 'mymodel', action: 'create' }, 
+                                                 { model: 'myothermodel', action: 'read' }] })
     ````
 
 ## Creating Permissions
@@ -66,21 +66,21 @@ Let's say you want to grant Users with the role collaborator with the ability to
         sails.log('new read permission', readPermission);
       })
       .catch(sails.log.error);
-```
+    ```
 
 2. Use the PermissionService helper method ‘grant’.
     ```js
-    Promise.all([PermissionService.grant({ role: ‘collaborator’, model: ‘Project’, action: ‘read’}), 
-                 PermissionService.grant({ role: ‘collaborator’, model: ‘Project’, action: ‘create’}), 
-                 PermissionService.grant({ role: ‘collaborator’, model: ‘Issue’, action: ‘read’}), 
-                 PermissionService.grant({ role: ‘collaborator’, model: ‘Issue’, action: ‘create’}]) 		    
-            .spread(function (projectRead, projectCreate, issueRead, issueCreate) { 			 
-                sails.log(’new read Project permission’, projectRead);
-                sails.log(’new create Project permission’, projectCreate); 
-                sails.log(’new read Issue permission’, issueRead); 
-                sails.log(’new create Issue permission’, issueCreate);                 
+    Promise.all([PermissionService.grant({ role: 'collaborator', model: 'Project', action: 'read'}),
+                 PermissionService.grant({ role: 'collaborator', model: 'Project', action: 'create'}),
+                 PermissionService.grant({ role: 'collaborator', model: 'Issue', action: 'read'}),
+                 PermissionService.grant({ role: 'collaborator', model: 'Issue', action: 'create'}])
+            .spread(function (projectRead, projectCreate, issueRead, issueCreate) {
+                sails.log('new read Project permission', projectRead);
+                sails.log('new create Project permission', projectCreate);
+                sails.log('new read Issue permission', issueRead);
+                sails.log('new create Issue permission', issueCreate);
             });
-```
+    ```
 
 ## Revoking Permissions
 Permissions are revoked simply by deleting the relevant Permission object, or by using the PermissionService helper method ‘revoke’.
@@ -108,9 +108,9 @@ Promise.bind({ }, Role.findOne({ name: 'collaborator' })
 
 There is also a helper method in PermissionService named ‘revoke’:
 ```js
-PermissionService.revoke({ model: ‘project’, action: ‘read’, role: ‘collaborator’, relation: ‘role’ })
+PermissionService.revoke({ model: 'project', action: 'read', role: 'collaborator', relation: 'role' })
     .then(function () {
-        sails.log(‘revoked “read” from “collaborator” on “Project”’);
+        sails.log('revoked “read” from “collaborator” on “Project”');
     });
 ```
 
@@ -118,14 +118,14 @@ PermissionService.revoke({ model: ‘project’, action: ‘read’, role: ‘co
 
 PermissionService has helpers to facilitate adding users to and removing users from a role.  You can pass a single username or an array of usernames to these functions.
 ```js
-PermissionService.addUsersToRole(‘someusername’, ‘collaborator’)
+PermissionService.addUsersToRole('someusername', 'collaborator')
     .then(function () {
-       sails.log(‘added “someusername” to role “collaborator”’);
+       sails.log('added “someusername” to role “collaborator”');
     });
 
-PermissionService.removeUsersFromRole([‘someusername’, ‘tjwebb’], ‘collaborator’)
+PermissionService.removeUsersFromRole(['someusername', 'tjwebb'], 'collaborator')
     .then(function () {
-        sails.log(‘removed “someusername” and “tjwebb” from role “collaborator”’);
+        sails.log('removed “someusername” and “tjwebb” from role “collaborator”');
     });
 ```
 
